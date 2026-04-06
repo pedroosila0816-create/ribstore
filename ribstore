@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RIBstore | iPhone 11 Branco</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+}
+
+/* HEADER */
+header {
+    background: #0d0d0d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* BANNER */
+.banner {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #1a1a1a, #2c2c2c);
+    color: white;
+}
+
+.banner h1 {
+    font-size: 28px;
+}
+
+.banner p {
+    color: #ccc;
+}
+
+/* PRODUTO */
+.produto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.preco {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.parcelamento {
+    color: #555;
+    font-size: 14px;
+}
+
+/* BOTÃO */
+.botao {
+    margin-top: 15px;
+    display: inline-block;
+    background: #0d0d0d;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* INFO */
+.info {
+    text-align: center;
+    padding: 30px;
+    background: white;
+}
+
+/* WHATSAPP FIXO */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>RIBstore</h1>
+    <p>iPhones e Acessórios | Ribeirão Preto</p>
+</header>
+
+<section class="banner">
+    <h1>iPhone 11 Branco</h1>
+    <p>Impecável • Garantia • Procedência 🔒</p>
+</section>
+
+<section class="produto">
+    <div class="card">
+        <h2>iPhone 11 Branco</h2>
+        <p class="preco">R$ 2.000</p>
+        <p class="parcelamento">Até 18x no cartão 💳</p>
+
+        <a class="botao" href="https://wa.me/SEUNUMERO?text=Tenho interesse no iPhone 11 Branco">
+            Comprar pelo WhatsApp
+        </a>
+    </div>
+</section>
+
+<section class="info">
+    <h2>Formas de pagamento</h2>
+    <p>Pix à vista • Débito • Crédito em até 18x</p>
+
+    <h2>Entrega</h2>
+    <p>Entrega em até 5 dias úteis em Ribeirão Preto 🚚</p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/SEUNUMERO?text=Olá, quero comprar um iPhone">
+    WhatsApp
+</a>
+
+</body>
+</html>
